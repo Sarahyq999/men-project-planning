@@ -89,5 +89,67 @@ Opportunity and Application.
 
 Opportunity.
 
-- Create new opportunities.
-- Read
+- Create: Add new opportunities.
+- Read: View available opportunities.
+- Update: Edit existing opportunities.
+- Delete: Remove opportunities.
+
+The Application model will allow users to submit and view applications, while organizations can update their status.
+
+**What actions should require a user to be signed in?**
+
+- Creating opportunities.
+- Editing and deleting their own opportunities.
+- Submitting applications.
+- Viewing personal applications.
+- Reviewing and updating applications for their own opportunities.
+
+Visitors can browse opportunities without signing in. Protected routes will use the `isSignedIn` middleware.
+
+## 7. Choose a Visual Theme
+
+**Which style would suit your application?**
+
+I haven't decided on the visual theme yet.
+
+**What colors would you like to use?**
+
+I haven't decided on the colors yet.
+
+**Are there any websites or applications that inspire you?**
+
+I am still exploring different websites and design ideas.
+
+## 8. Explore Stretch Goals
+
+**Are there any additional features or APIs you would be interested in exploring?**
+
+- Advanced search and filtering.
+- Opportunity calendar.
+- Email notifications.
+- Image upload.
+- Future expansion across GCC countries.
+
+**How would these features benefit your application's users?**
+
+They would help users find opportunities, stay updated, and manage their applications more easily.
+
+## 9. Start Thinking About User Stories
+
+1. **Create:** As an organization, I want to create an opportunity listing so that users can apply for it.
+
+2. **Read:** As a user, I want to view available opportunities so that I can find suitable ones.
+
+3. **Update:** As an organization, I want to edit or update the opportunities I created so that the information stays accurate.
+
+4. **Delete:** As an organization, I want to delete my opportunity listings so that unavailable opportunities are removed.
+
+5. **Apply:** As a user, I want to apply for available opportunities so that I can participate.
+
+6. **Application Status:** As a user, I want to check the status of my applications so that I can follow my progress.
+
+7. **Search:** As a user, I want to search and filter opportunities so that I can find relevant ones.
+
+8. **Vision and Mission:** As a user, I want to read about the platform's vision and mission so that I can understand its purpose.
+
+9. **Authentication:** As a user, I want to sign up and sign in so that I can access my account.
